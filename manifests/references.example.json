@@ -1,0 +1,26 @@
+{
+  "group_id": "ep001_sh001",
+  "references": [
+    {
+      "path": "assets/images/hero.png",
+      "kind": "image",
+      "role": "identity",
+      "tag": "<Picture 1>",
+      "immutable": true
+    },
+    {
+      "path": "assets/videos/action.mp4",
+      "kind": "video",
+      "role": "motion_camera_timing",
+      "tag": "<Video 1>",
+      "immutable": false
+    },
+    {
+      "path": "assets/audio/voice.wav",
+      "kind": "audio",
+      "role": "voice_reference",
+      "tag": "<Audio 1>",
+      "immutable": false
+    }
+  ]
+}
